@@ -127,6 +127,28 @@ Aspiring Data Analyst | Python | SQL | Power BI | Excel
 
 GitHub: [SabihaProjects](https://github.com/SabihaProjects)
 
+## 📂 Complete Project Files & Resources
+
+The complete project directory, including datasets, Python notebooks, SQL scripts, Excel workbooks, Power BI dashboards, reports, and supporting documentation, is available on Google Drive.
+
+### Access Complete Project Folder
+
+📁 **[Click Here to Access the Complete Project on Google Drive](https://drive.google.com/drive/folders/1g3PcdDqBu1m1W713-K5mUou9HvHdJis0?usp=sharing)**
+
+The folder contains:
+
+- Original and cleaned datasets
+- Python source files and Jupyter Notebooks
+- SQL scripts and database documentation
+- Excel analysis and dashboards
+- Power BI dashboard files
+- Exploratory Data Analysis reports
+- Project documentation and presentations
+
+**Access Permission:** View Only
+
+
+
 ---
 
 *This project demonstrates practical applications of data analytics, business intelligence, and data-driven problem solving.*
